@@ -1,0 +1,9 @@
+../Core/Src/main.c:85:20:ring_put	24	static
+../Core/Src/main.c:94:19:ring_get	16	static
+../Core/Src/main.c:103:13:bridge_pump	32	static
+../Core/Src/main.c:112:6:HAL_UART_RxCpltCallback	16	static
+../Core/Src/main.c:123:6:HAL_UART_ErrorCallback	16	static
+../Core/Src/main.c:138:5:main	8	static
+../Core/Src/main.c:192:6:SystemClock_Config	88	static
+../Core/Src/main.c:251:6:MPU_Config	24	static
+../Core/Src/main.c:282:6:Error_Handler	4	static,ignoring_inline_asm
